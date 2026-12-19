@@ -50,5 +50,3 @@ The server remains running for subsequent client invocations. Stop it with `Ctrl
 
 - [`signal(7)`](https://man7.org/linux/man-pages/man7/signal.7.html) and [`kill(2)`](https://man7.org/linux/man-pages/man2/kill.2.html) for UNIX signal behavior and process signaling.
 - [`sigaction(2)`](https://man7.org/linux/man-pages/man2/sigaction.2.html) for installing signal handlers.
-
-For this documentation update, AI was used to read the project subject, summarize the existing client/server behavior, and draft this README. The C program logic was not generated or changed as part of this update.
